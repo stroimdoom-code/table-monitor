@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(mkdir *)",
+      "Bash(del *)",
+      "Bash(ruff *)",
+      "Bash(pytest *)"
+    ]
+  },
+  "$version": 3
+}
